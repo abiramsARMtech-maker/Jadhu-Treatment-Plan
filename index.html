@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>JADHU Health | Learner Assessment & Treatment Plan</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <div class="brand">
+      <img class="brand-logo" src="assets/images/jadhu-logo.png" alt="Jadhu Health" width="798" height="377">
+      <div class="brand-divider"></div><div class="brand-context">Clinical workspace<br><strong>Assessment & treatment plan</strong></div>
+    </div>
+    <div class="actions">
+      <button class="btn btn-clear" type="button" id="resetTop">Reset</button>
+      <button class="btn btn-outline" type="button" id="previewTop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg>Preview</button>
+      <button class="btn btn-primary" type="button" id="downloadTop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download PDF</button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <aside class="sidebar"><div class="side-panel"><div class="side-eyebrow">Report sections</div><nav id="sectionNav" aria-label="Report sections"></nav><div class="side-note"><strong>Private by design</strong>Details stay in this browser session. Download the PDF before closing or refreshing the page.</div></div></aside>
+  <main>
+    <div class="hero">
+      <div><div class="eyebrow">Learner care • Clinical documentation</div><h1>Learner Assessment <em>& Treatment Plan</em></h1><p>Record assessment findings, define goals and prepare a personalized treatment plan in a professional A4 report.</p></div>
+      <div class="hero-tag"><span class="dot"></span>New report</div>
+    </div>
+    <form id="planForm" autocomplete="off" novalidate></form>
+    <div class="bottom"><div><strong>Ready to export your report?</strong><p>Review the entered details before downloading. Blank fields remain blank in the report.</p></div><div class="actions"><button class="btn btn-outline" type="button" id="resetBottom">Reset</button><button type="button" class="btn btn-outline" id="previewBottom">Preview</button><button type="button" class="btn btn-primary" id="downloadBottom">Download PDF</button></div></div>
+    <footer class="footer">JADHU Health · Learner assessment and treatment planning</footer>
+  </main>
+</div>
+<dialog id="previewDialog" aria-label="PDF report preview"><div class="dialog-layout"><div class="dialog-head"><div><strong>Report preview</strong><small>Actual A4 PDF output</small></div><div class="actions"><button class="btn btn-primary" id="downloadPreview" type="button">Download PDF</button><button class="btn btn-outline" id="closePreview" type="button">Close</button></div></div><iframe id="pdfFrame" title="Treatment plan PDF preview"></iframe></div></dialog>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+
+<!-- Local JavaScript dependencies. No CDN or external API required. -->
+<script src="assets/js/pdf-lib.bundle.js"></script>
+<script src="assets/js/logo-data.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
